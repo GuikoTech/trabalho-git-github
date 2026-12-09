@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recuperação · A escolha do framework front-end</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="inicio">
+  <div class="reading-progress" aria-hidden="true"></div>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="wrap top">
+    <a class="brand" href="#inicio" aria-label="Ir para o início"><span aria-hidden="true">&lt;/&gt;</span></a>
+    <nav aria-label="Seções da pesquisa">
+      <a href="#comparacao">Comparação</a>
+      <a href="#demonstracoes">Demonstrações</a>
+      <a href="#decisao">Cenários</a>
+      <a href="#fontes">Fontes</a>
+    </nav>
+  </header>
+  <main id="conteudo" class="wrap">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <p class="kicker">Recuperação · Frameworks Front-End</p>
+        <h1 id="titulo">A escolha do framework <em>front-end</em></h1>
+        <p class="lead entrance">Produtividade vs. complexidade no mercado atual</p>
+        <p>Como React, Angular, Vue e Svelte afetam o trabalho da equipe e a experiência de quem usa a aplicação?</p>
+        <a class="button" href="#comparacao">Explorar a comparação <span aria-hidden="true">↘</span></a>
+      </div>
+      <aside class="identity" aria-label="Identificação do aluno">
+        <div class="photo-frame hero-photo"><img src="media/codigo.jpg" width="1000" height="666" alt="Notebook com código aberto na tela"></div>
+        <p class="kicker">Desenvolvimento Web e Mobile</p>
+        <strong>Guilherme Custódio Rocha</strong>
+        <p>Turma 8.218 TEC-SLLKO-DWM-EAD-1</p>
+      </aside>
+    </section>
+
+    <section id="comparacao" aria-labelledby="comparacao-titulo">
+      <p class="kicker">Pesquisa comparativa</p>
+      <h2 id="comparacao-titulo" data-reveal>O que muda na prática?</h2>
+      <p class="intro">A análise considera o tempo para começar, as decisões de arquitetura e a manutenção da interface. As avaliações são qualitativas e dependem da experiência da equipe e do tamanho do projeto.</p>
+      <div class="grid">
+        <article data-reveal class="card react"><p class="kicker">Biblioteca de UI</p><h3>React</h3><p>Componentes reutilizáveis favorecem equipes que mantêm várias telas semelhantes. Em um projeto iniciado do zero, a liberdade também exige definir como organizar rotas e compartilhar dados entre telas. <a href="#ref-react">[1]</a></p></article>
+        <article data-reveal class="card angular"><p class="kicker">Framework de aplicações</p><h3>Angular</h3><p>Roteamento, formulários e injeção de dependências dão à equipe uma base comum. O aprendizado inicial é maior, mas essas convenções ajudam quando várias pessoas mantêm o mesmo sistema por anos. <a href="#ref-angular">[2]</a></p></article>
+        <article data-reveal class="card vue"><p class="kicker">Framework progressivo</p><h3>Vue</h3><p>Permite adotar componentes aos poucos. Isso é útil quando apenas uma parte do site precisa ficar interativa. Em uma aplicação maior, a equipe precisa combinar padrões para organizar componentes e estado. <a href="#ref-vue">[3]</a></p></article>
+        <article data-reveal class="card svelte"><p class="kicker">Framework com compilador</p><h3>Svelte</h3><p>Parte do trabalho de transformação dos componentes acontece na compilação. A sintaxe próxima de HTML, CSS e JavaScript pode agilizar a prototipagem, desde que a equipe domine o modelo de reatividade. <a href="#ref-svelte">[4]</a></p></article>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Tabela comparativa com rolagem horizontal em telas estreitas">
+        <table>
+          <caption>Produtividade, complexidade e efeitos na interface</caption>
+          <thead><tr><th scope="col">Tecnologia</th><th scope="col">Produtividade</th><th scope="col">Complexidade</th><th scope="col">Implicação para UX</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">React</th><td>Reúso de componentes em várias jornadas.</td><td>Escolher e integrar ferramentas da aplicação.</td><td>Um componente de formulário bem testado ajuda a manter mensagens e foco consistentes.</td></tr>
+            <tr><th scope="row">Angular</th><td>Recursos oficiais para rotas e formulários.</td><td>Aprender convenções, TypeScript e injeção de dependências.</td><td>Validações padronizadas favorecem uma experiência coerente em sistemas com muitos formulários.</td></tr>
+            <tr><th scope="row">Vue</th><td>Adoção gradual em páginas existentes.</td><td>Definir padrões comuns quando o número de telas cresce.</td><td>Uma equipe pode melhorar filtros e menus preservando outras partes já familiares ao público.</td></tr>
+            <tr><th scope="row">Svelte</th><td>Componentes concisos e transições integradas.</td><td>Aprender reatividade e avaliar bibliotecas para as integrações.</td><td>Transições podem indicar uma mudança de estado, desde que respeitem a preferência por movimento reduzido.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">Em telas estreitas, deslize a tabela para ver todas as colunas.</p>
+      <h3>Adoção no mercado</h3>
+      <p>No recorte de tecnologias web da pesquisa Stack Overflow de 2026, React foi declarado por 41,5% dos 10.281 respondentes da pergunta, seguido, entre as quatro tecnologias estudadas, por Vue (17,2%), Angular (16,0%) e Svelte (7,8%). A pergunta aceitava múltiplas respostas. Esses dados ajudam a contextualizar a adoção entre participantes, com alcance limitado para estimar vagas no Brasil ou prever a qualidade da interface. <a href="#ref-mercado">[5]</a></p>
+    </section>
+
+    <section id="demonstracoes" aria-labelledby="demo-title">
+      <p class="kicker">Interface em ação</p>
+      <h2 id="demo-title" data-reveal>Do código à experiência do usuário</h2>
+      <div class="carousel card" role="region" aria-label="Carrossel de imagens do desenvolvimento front-end">
+        <figure class="slide" data-slide>
+          <div class="photo-frame"><img src="media/codigo.jpg" width="1000" height="666" loading="lazy" alt="Notebook com editor de código na tela"></div>
+          <figcaption><strong>Componentes reutilizáveis.</strong> Um mesmo botão ou campo pode manter o comportamento em várias telas.</figcaption>
+        </figure>
+        <figure class="slide" data-slide>
+          <div class="photo-frame"><img src="media/equipe.jpg" width="1100" height="733" loading="lazy" alt="Pessoas trabalhando juntas com computadores"></div>
+          <figcaption><strong>Decisões de equipe.</strong> Convenções compartilhadas facilitam a revisão e a manutenção.</figcaption>
+        </figure>
+        <figure class="slide" data-slide>
+          <div class="photo-frame"><img src="media/mobile.jpg" width="1100" height="733" loading="lazy" alt="Pessoa usando um smartphone"></div>
+          <figcaption><strong>Experiência móvel.</strong> Testar em uma tela pequena ajuda a identificar alvos difíceis de tocar e texto pouco legível.</figcaption>
+        </figure>
+        <div class="carousel-controls" hidden>
+          <button type="button" id="previous">← Anterior</button>
+          <span id="slide-status" aria-live="polite" aria-atomic="true"></span>
+          <button type="button" id="next">Próxima →</button>
+        </div>
+      </div>
+      <h3 class="video-heading" data-reveal>Vídeos demonstrativos</h3>
+      <p>Os vídeos começam sem som quando entram na tela. Use os controles para reproduzir ou pausar.</p>
+      <div class="grid video-grid">
+        <figure class="card" data-reveal>
+          <video controls muted playsinline preload="none" poster="media/poster-escolha.jpg" aria-label="Vídeo sobre critérios para escolher um framework">
+            <source src="media/escolha.mp4" type="video/mp4">
+          </video>
+          <figcaption><strong>Como escolher a tecnologia.</strong> Considere o escopo, os conhecimentos da equipe e as necessidades de manutenção.</figcaption>
+        </figure>
+        <figure class="card" data-reveal>
+          <video controls muted playsinline preload="none" poster="media/poster-ux.jpg" aria-label="Vídeo sobre como avaliar a experiência da interface">
+            <source src="media/ux.mp4" type="video/mp4">
+          </video>
+          <figcaption><strong>Como avaliar a interface.</strong> Teste navegação por teclado, leitura no celular e feedback às interações.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="decisao" aria-labelledby="decisao-titulo">
+      <p class="kicker">Aplicação prática</p>
+      <h2 id="decisao-titulo" data-reveal>Qual eu escolheria em cada cenário?</h2>
+      <p class="intro">Abra um cenário para ler a justificativa e o critério de experiência do usuário.</p>
+      <div class="scenarios">
+        <details open><summary>Página institucional com um catálogo · Vue</summary><p>Eu adotaria Vue só no catálogo para implementar filtros sem reestruturar a página inteira. No celular, verificaria se o usuário consegue limpar os filtros e perceber quando a busca retorna zero resultados.</p></details>
+        <details open><summary>Sistema acadêmico com muitos formulários · Angular</summary><p>Eu escolheria Angular porque as ferramentas de formulários facilitam repetir padrões de validação em matrícula, cadastro e solicitações. Testaria se uma pessoa usando apenas o teclado consegue localizar e corrigir campos inválidos.</p></details>
+        <details open><summary>Loja com equipe experiente em React · React</summary><p>Eu aproveitaria o conhecimento da equipe para compartilhar componentes entre catálogo, carrinho e pagamento. Priorizaria manter o estado do carrinho ao voltar de uma etapa e comunicar ao usuário quando um item é adicionado.</p></details>
+        <details open><summary>Painel interativo com escopo reduzido · Svelte</summary><p>Eu prototiparia com Svelte pela concisão dos componentes e avaliaria cedo a integração com a biblioteca de gráficos. Testaria a resposta aos filtros em um celular de entrada e ofereceria os valores também em texto ou tabela.</p></details>
+      </div>
+    </section>
+
+    <section aria-labelledby="ux-titulo">
+      <p class="kicker">Experiência do usuário</p>
+      <h2 id="ux-titulo">Como eu avaliaria a escolha?</h2>
+      <p>Compararia a mesma tarefa, como localizar um item e adicioná-lo ao carrinho, em um protótipo com dados equivalentes. Mediria tempo de implementação e retrabalho para a equipe. Para o público, observaria conclusão da tarefa, erros, navegação por teclado e legibilidade em telas estreitas.</p>
+      <p>Para investigar desempenho em produção, usaria LCP para carregamento do conteúdo principal, INP para resposta às interações e CLS para estabilidade visual. Imagens, fontes, volume de JavaScript e estratégia de renderização também influenciam essas métricas. A pesquisa bibliográfica não inclui testes de desempenho entre frameworks. <a href="#ref-vitals">[6]</a></p>
+      <p class="callout"><strong>Conclusão.</strong> Eu escolheria a tecnologia pelo fluxo mais importante do projeto e pela capacidade da equipe de mantê-lo. Nesta página, com conteúdo editorial e interações bem delimitadas, HTML, CSS e JavaScript atendem ao carrossel, aos vídeos e às animações sem adicionar dependências externas.</p>
+    </section>
+
+    <section id="fontes" aria-labelledby="fontes-titulo">
+      <h2 id="fontes-titulo">Fontes consultadas</h2>
+      <ol class="sources">
+        <li id="ref-react"><a href="https://react.dev/learn">React · Quick Start</a></li>
+        <li id="ref-angular"><a href="https://angular.dev/overview">Angular · What is Angular?</a></li>
+        <li id="ref-vue"><a href="https://vuejs.org/guide/introduction.html">Vue.js · Introduction</a></li>
+        <li id="ref-svelte"><a href="https://svelte.dev/docs/svelte/overview">Svelte · Overview</a></li>
+        <li id="ref-mercado"><a href="https://survey.stackoverflow.co/2026/technology/data/web-framework">Stack Overflow Developer Survey 2026 · Web frameworks and technologies</a></li>
+        <li id="ref-vitals"><a href="https://developers.google.com/search/docs/appearance/core-web-vitals">Google Search Central · Core Web Vitals</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion">MDN · prefers-reduced-motion</a></li>
+      </ol>
+      <p>Fotografias de <a href="https://images.unsplash.com/photo-1498050108023-c5249f4df085">código</a>, <a href="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">colaboração</a> e <a href="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c">uso de celular</a> via Unsplash. Vídeos produzidos para esta página a partir dessas fotografias.</p>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Guilherme Custódio Rocha · Desenvolvimento Web e Mobile</span><a href="#inicio">Voltar ao topo ↑</a></footer>
+</body>
+</html>
