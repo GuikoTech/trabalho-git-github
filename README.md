@@ -1,4 +1,4 @@
-# Recuperação de Frameworks Front-End
+ Frameworks Front-End
 
 **Tema:** A escolha do framework front-end — produtividade vs. complexidade no mercado atual  
 **Aluno:** Guilherme Custódio Rocha  
